@@ -1,0 +1,48 @@
+{
+    "title": "Indeed Job Scraper Input",
+    "description": "Configure your Indeed job search parameters",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "searchTerms": {
+            "title": "Search Terms",
+            "description": "List of job search keywords (e.g., 'software engineer', 'data analyst')",
+            "type": "array",
+            "editor": "stringList",
+            "items": {
+                "type": "string"
+            },
+            "prefill": ["software engineer"],
+            "example": ["software engineer", "data analyst", "product manager"]
+        },
+        "location": {
+            "title": "Location",
+            "description": "Job location (e.g., 'New York, NY', 'Remote', 'London')",
+            "type": "string",
+            "editor": "textfield",
+            "prefill": "New York, NY",
+            "example": "San Francisco, CA"
+        },
+        "maxResults": {
+            "title": "Max Results",
+            "description": "Maximum number of job listings to scrape per search term",
+            "type": "integer",
+            "editor": "number",
+            "default": 50,
+            "minimum": 1,
+            "maximum": 500,
+            "prefill": 50
+        },
+        "country": {
+            "title": "Country",
+            "description": "Indeed country domain to search",
+            "type": "string",
+            "editor": "select",
+            "enum": ["us", "uk", "ca", "au", "in"],
+            "enumTitles": ["United States", "United Kingdom", "Canada", "Australia", "India"],
+            "default": "us",
+            "prefill": "us"
+        }
+    },
+    "required": ["searchTerms"]
+}

@@ -1,0 +1,18 @@
+{
+    "name": "indeed-job-scraper",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Scrape job listings from Indeed.com with salary data, job descriptions, and company info",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "apify": "^3.2.6",
+        "crawlee": "^3.12.1",
+        "puppeteer": "^23.11.1"
+    },
+    "author": "George The Developer",
+    "license": "ISC"
+}

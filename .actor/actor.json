@@ -1,0 +1,9 @@
+{
+    "actorSpecification": 1,
+    "name": "indeed-job-scraper",
+    "title": "Indeed Job Scraper",
+    "description": "Scrape job listings from Indeed.com with salary data, job descriptions, and company info",
+    "version": "1.0",
+    "dockerfile": "../Dockerfile",
+    "input": "./input_schema.json"
+}
